@@ -1,6 +1,6 @@
-def prix_course(comptuer,heure):
+def prix_course(compteur,heure):
     if heure >= 20 or heure < 6 :
-        return comptuer * 1.5
+        return compteur * 1.5
     else :
         return comptuer
 assert prix_course(10,19) == 10
